@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SkyTravel</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>✈ SkyTravel</h1>
+
+    <nav>
+      <a href="#">Inicio</a>
+      <a href="#">Vuelos</a>
+      <a href="index2.html">Otra Pagina</a>
+      <a href="#">Contacto</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="search-box">
+      <h2>Buscar vuelos</h2>
+
+      <div class="form-grid">
+        <input type="text" id="origen" placeholder="Origen">
+
+        <input type="text" id="destino" placeholder="Destino">
+
+        <input type="date" id="fecha">
+
+        <select id="clase">
+          <option>Economy</option>
+          <option>Business</option>
+          <option>First Class</option>
+        </select>
+
+        <button onclick="buscarVuelos()">
+          Buscar
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section class="results">
+    <h2>Resultados</h2>
+
+    <div id="lista-vuelos"></div>
+  </section>
+
+  <footer>
+    <p>© 2026 SkyTravel</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
